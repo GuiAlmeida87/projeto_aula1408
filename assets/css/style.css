@@ -10,3 +10,43 @@ body {
     color: #fff;
     background: #fff;
 }
+.topbar {
+    background: #000;
+    height: 8px;
+}
+
+.banner {
+    background: #7a7a7a;
+    height: 220px;
+}
+
+.main-nav {
+    background: #262626;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.main-nav li {
+    border-right: 1px solid #444;
+}
+
+.main-nav li:last-child {
+    border-right: none;
+}
+
+.main-nav a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 14px 18px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.main-nav a:hover {
+    background: #3a3a3a;
+}
