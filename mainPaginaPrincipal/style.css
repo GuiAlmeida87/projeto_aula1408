@@ -1,0 +1,51 @@
+.page-wrapper {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px;
+}
+
+.main-content{
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.cards-duplas {
+    display: flex;
+    gap: 12px;
+}
+
+.cards-duplas .card {
+    flex: 1;
+}
+
+.card-categoria .card-body h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card-categoria .card-body p {
+    line-height: 1.6;
+    margin-bottom: 14px;
+}
+
+.mais-artigos-title {
+    clear: both;
+    background: #262626;
+    padding: 10px 14px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.mais-artigos-list,
+.mais-lidos-list {
+    list-style: disc;
+    padding: 14px 14px 14px 30px;
+}
+
+.mais-artigos-list li,
+.mais-lidos-list li {
+    margin-bottom: 6px;
+}
